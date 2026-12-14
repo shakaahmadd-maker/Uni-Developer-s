@@ -1,0 +1,6 @@
+{
+  "name": "Home Care Services",
+  "description": "Compassionate Care. Right at Home. Personalized non-medical senior home care, companionship, personal assistance, and family respite support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
